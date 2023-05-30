@@ -6,7 +6,7 @@ PyPI homepages
 * https://pypi.org
 * https://test.pypi.org
 
-The pypi configuration should be stored in `~/.pypirc.
+The pypi configuration should be stored in `~/.pypirc`.
 
 Upload release to testpypi
 
