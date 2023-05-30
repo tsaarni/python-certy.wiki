@@ -19,3 +19,13 @@ Packages can be deleted from test.pypi.org but NOT reuploaded with the same vers
 To delete, go to https://test.pypi.org/manage/projects/, click manage on package and delete.
 Update package version in `src/certy/__init__.py` and run `rm -r dist`.
 
+
+When happy with the results, set the real version number and upload to pypi:
+
+```bash
+flit publish
+```
+
+For flit documentation for `pyproject.toml` see https://flit.pypa.io/en/stable/pyproject_toml.html.
+
+
