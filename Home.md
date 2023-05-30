@@ -15,4 +15,7 @@ git clean -fdx
 flit publish --repository testpypi
 ```
 
-Packages can be delete on test.pypi.org. Go to https://test.pypi.org/manage/projects/, click manage on package and delete.
+Packages can be deleted from test.pypi.org but NOT reuploaded with the same version. 
+To delete, go to https://test.pypi.org/manage/projects/, click manage on package and delete.
+Update package version in `src/certy/__init__.py` and run `rm -r dist`.
+
