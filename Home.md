@@ -28,4 +28,9 @@ flit publish
 
 For flit documentation for `pyproject.toml` see https://flit.pypa.io/en/stable/pyproject_toml.html.
 
+## TODO
+
+First, generate an API token for your account or project at https://pypi.org/manage/account/token/. Then, use this token when publishing instead of your username and password. See https://pypi.org/help/#apitoken for help using API tokens to publish.
+
+
 
