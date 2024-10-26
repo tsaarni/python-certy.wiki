@@ -1,11 +1,6 @@
-## Publish release
+# Release instructions
 
-PyPI homepages
-
-* https://pypi.org
-* https://test.pypi.org
-
-### Preparation
+## Preparations
 
 First, generate an API token for your account or project
 
@@ -39,7 +34,7 @@ source .venv/bin/activate
 pip install -r dev-requirements.txt
 ```
 
-### Upload release to testpypi
+## Upload release to testpypi
 
 Testpypi is for testing the release process.
 
@@ -54,7 +49,7 @@ To delete, go to https://test.pypi.org/manage/projects/, click manage on package
 When happy with the results, proceed with publishing to pypi.
 
 
-### Upload release to pypi
+## Upload release to pypi
 
 Follow the steps to publish release to PyPi https://pypi.org/project/certy/.
 
@@ -67,3 +62,8 @@ Follow the steps to publish release to PyPi https://pypi.org/project/certy/.
 1. Create github release by submitting form at https://github.com/tsaarni/python-certy/releases/new.
 
 For flit documentation for `pyproject.toml` see https://flit.pypa.io/en/stable/pyproject_toml.html.
+
+## Links
+
+* https://pypi.org
+* https://test.pypi.org
