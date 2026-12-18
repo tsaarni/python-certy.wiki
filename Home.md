@@ -26,17 +26,13 @@ repository = https://test.pypi.org/legacy/
 username = <USER>
 ```
 
-Install dependencies for publishing:
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/).
+Flit is run with `uvx`, so it does not need to be installed separately.
 
-```
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r dev-requirements.txt
-```
 ## Test build
 
 ```
-flit build
+uvx flit build
 ```
 
 ## Upload release to testpypi
@@ -45,7 +41,7 @@ Testpypi is for testing the release process.
 
 ```bash
 git reset --hard
-flit publish --repository testpypi
+uvx flit publish --repository testpypi
 ```
 
 Packages can be deleted from test.pypi.org but NOT reuploaded with the same version. 
@@ -61,7 +57,7 @@ Follow the steps to publish release to PyPi https://pypi.org/project/certy/.
 1. Make sure you are at `main` branch `git status` and the working directory is clean `git reset --hard`.
 1. Set the next version number in `src/certy/__init__.py` and commit the change `git add src/certy/__init__.py && git commit -m "Release version x.y.z"`.
 1. Tag the release `git tag vx.y.z`
-1. Publish the release to pypi `flit publish`
+1. Publish the release to pypi `uvx flit publish`
 1. Check that the publish was successful at https://pypi.org/project/certy/#files
 1. Push changes `git push && git push --tags`
 1. Create github release by submitting form at https://github.com/tsaarni/python-certy/releases/new.
