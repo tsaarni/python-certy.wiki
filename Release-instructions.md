@@ -76,7 +76,7 @@ Follow the steps to publish release to PyPI https://pypi.org/project/certy/.
 6. Publish the release to PyPI: `uvx flit publish`
 7. Check that the publish was successful at https://pypi.org/project/certy/#files
 8. Push changes: `git push && git push --tags`
-9. Create github release by submitting form at https://github.com/tsaarni/python-certy/releases/new.
+9. Create github release `gh release create v$VERSION --generate-notes`
 
 For flit documentation for `pyproject.toml` see https://flit.pypa.io/en/stable/pyproject_toml.html.
 
